@@ -1,5 +1,1467 @@
 
 <!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lovinity Academyのオンライン英語。中学生の高校入試対策。30分×月8回のセミプライベート（講師1名・生徒2名）レッスン。">
+
+<title>オンライン英語 | Lovinity Academy</title>
+
+<link rel="icon" href="../lovinity-logo.png">
+<link rel="apple-touch-icon" href="../lovinity-logo.png">
+
+<style>
+:root {
+  --gold: #b9954b;
+  --gold-dark: #8c6c32;
+  --ink: #252525;
+  --muted: #777;
+  --cream: #faf8f3;
+  --warm: #f5efe3;
+  --blue: #eaf3f6;
+  --mint: #edf4ed;
+  --line: #e8dfcf;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: "Helvetica Neue", "Hiragino Kaku Gothic ProN",
+               "Yu Gothic", Arial, sans-serif;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+section {
+  scroll-margin-top: 110px;
+}
+
+/* 共通ヘッダー */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+header nav a {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+header nav a:hover {
+  color: var(--gold);
+}
+
+/* 共通パーツ */
+
+.container {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.bg-cream {
+  background: var(--cream);
+}
+
+.bg-blue {
+  background: var(--blue);
+}
+
+.eyebrow {
+  display: block;
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 4vw, 43px);
+  font-weight: normal;
+  line-height: 1.3;
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.gold-line {
+  width: 48px;
+  height: 2px;
+  background: var(--gold);
+  margin: 18px auto;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 13px 28px;
+  background: var(--gold);
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .4px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold-dark);
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: white;
+}
+
+.small-note {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.photo-credit {
+  font-size: 11px;
+  color: var(--muted);
+  text-align: right;
+  margin-top: 8px;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #fff 0%,
+    #fbf8f1 55%,
+    #f2eadb 100%
+  );
+}
+
+.hero-inner {
+  width: min(1220px, 92%);
+  margin: auto;
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 70px 0;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-copy h1 {
+  font-family: Georgia, "Yu Mincho", serif;
+  font-size: clamp(37px, 5vw, 65px);
+  font-weight: normal;
+  line-height: 1.48;
+  letter-spacing: 1px;
+  margin: 12px 0 22px;
+}
+
+.hero-copy h1 em {
+  color: var(--gold-dark);
+  font-style: normal;
+}
+
+.hero-copy .description {
+  max-width: 460px;
+  color: #5d5d5d;
+  font-size: 15px;
+  line-height: 2.1;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.hero-tags span {
+  font-size: 12px;
+  background: rgba(255,255,255,.8);
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  padding: 6px 13px;
+}
+
+.hero-photo-wrap {
+  position: relative;
+  padding: 15px 15px 25px 0;
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: 510px;
+  object-fit: cover;
+  border-radius: 180px 180px 8px 8px;
+  box-shadow: 0 20px 50px rgba(65,50,25,.10);
+}
+
+.hero-sticker {
+  position: absolute;
+  bottom: 6px;
+  left: -25px;
+  background: white;
+  padding: 18px 24px;
+  border-radius: 7px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+.hero-sticker strong {
+  display: block;
+  color: var(--gold-dark);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  line-height: 1.3;
+}
+
+.hero-sticker span {
+  display: block;
+  font-size: 11px;
+  color: #666;
+}
+
+/* BENEFITS */
+
+.benefits {
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.benefit {
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.benefit + .benefit {
+  border-left: 1px solid var(--line);
+}
+
+.benefit strong {
+  display: block;
+  font-family: Georgia, serif;
+  color: var(--gold-dark);
+  font-size: clamp(25px, 4vw, 37px);
+  line-height: 1.4;
+}
+
+.benefit span {
+  font-size: 12px;
+  color: #666;
+}
+
+/* INTRO */
+
+.intro {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro h2 {
+  font-family: Georgia, "Yu Mincho", serif;
+  font-weight: normal;
+  font-size: clamp(25px, 4vw, 38px);
+  line-height: 1.7;
+  margin: 0 0 28px;
+}
+
+.intro p {
+  font-size: 15px;
+  line-height: 2.4;
+  color: #555;
+}
+
+.intro strong {
+  color: var(--gold-dark);
+}
+
+/* COURSES */
+
+.course-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+  margin: 65px 0;
+}
+
+.course-feature.reverse .course-visual {
+  order: 2;
+}
+
+.course-visual {
+  position: relative;
+}
+
+.course-visual img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.course-visual .photo-label {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background: rgba(255,255,255,.94);
+  padding: 11px 17px;
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.course-copy .number {
+  font-family: Georgia, serif;
+  color: var(--gold);
+  font-size: 17px;
+}
+
+.course-copy h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(32px, 4vw, 43px);
+  margin: 10px 0 5px;
+  line-height: 1.3;
+}
+
+.course-copy .course-subtitle {
+  color: var(--gold-dark);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.course-copy h4 {
+  font-size: clamp(19px, 2.7vw, 25px);
+  line-height: 1.65;
+  margin: 24px 0 15px;
+}
+
+.course-copy p {
+  color: #555;
+  font-size: 14px;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+}
+
+.course-list li {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.course-list li::before {
+  content: "✓";
+  color: var(--gold-dark);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.price-panel {
+  margin-top: 26px;
+  padding: 20px 22px;
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.price-panel .price-label {
+  font-size: 12px;
+  color: #777;
+}
+
+.price-panel .price-value {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--gold-dark);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.price-panel .price-value small {
+  font-family: sans-serif;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.course-copy .btn {
+  margin-top: 23px;
+}
+
+/* HOW IT WORKS */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.step {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.step .step-num {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: var(--gold);
+}
+
+.step h3 {
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+.step p {
+  color: #666;
+  font-size: 13px;
+}
+
+/* TEACHERS */
+
+.teacher-intro {
+  max-width: 780px;
+  margin: 0 auto 35px;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}
+
+.teacher-process {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.teacher-step {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 24px 16px;
+  text-align: center;
+  background: white;
+}
+
+.teacher-step .num {
+  display: block;
+  font-family: Georgia, serif;
+  color: var(--gold);
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.teacher-step h3 {
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.teacher-step p {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* LESSON INFORMATION */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.info-card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 35px;
+  border-radius: 7px;
+}
+
+.info-card h3 {
+  font-size: 19px;
+  margin: 0 0 23px;
+  color: var(--gold-dark);
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 14px;
+  border-bottom: 1px solid #eee;
+  padding: 12px 0;
+  font-size: 13px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row strong {
+  color: #555;
+}
+
+.info-row span {
+  color: #666;
+}
+
+/* CTA */
+
+.cta-section {
+  background: linear-gradient(135deg, #f6f0e4, #eaf3f6);
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-family: Georgia, "Yu Mincho", serif;
+  font-weight: normal;
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.6;
+  margin: 10px 0 20px;
+}
+
+.cta-section p {
+  font-size: 14px;
+  color: #555;
+  line-height: 2;
+}
+
+.cta-section .btn {
+  margin: 20px 0 15px;
+}
+
+.cta-section .small-note {
+  max-width: 520px;
+  margin: auto;
+}
+
+/* FOOTER */
+
+footer {
+  background: #252525;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+footer .footer-brand {
+  display: block;
+  font-family: Georgia, serif;
+  color: var(--gold);
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+footer .footer-tagline {
+  font-family: Georgia, serif;
+  letter-spacing: 2px;
+  color: #ddd;
+}
+
+footer a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+footer a:hover {
+  color: var(--gold);
+}
+
+footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+footer small {
+  color: #aaa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .hero-inner {
+    gap: 30px;
+  }
+
+  .hero-photo {
+    height: 440px;
+  }
+
+  .course-feature {
+    gap: 35px;
+  }
+
+  .teacher-process {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  header {
+    justify-content: center;
+  }
+
+  header nav {
+    justify-content: center;
+    gap: 11px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding: 55px 0 65px;
+    gap: 38px;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-copy .description {
+    margin: auto;
+  }
+
+  .hero-actions,
+  .hero-tags {
+    justify-content: center;
+  }
+
+  .hero-photo-wrap {
+    width: 90%;
+    margin: auto;
+    padding: 0 0 20px;
+  }
+
+  .hero-photo {
+    height: 360px;
+    border-radius: 140px 140px 8px 8px;
+  }
+
+  .hero-sticker {
+    left: -10px;
+    padding: 12px 18px;
+  }
+
+  .hero-sticker strong {
+    font-size: 22px;
+  }
+
+  .benefits {
+    padding: 10px 0;
+  }
+
+  .benefit {
+    padding: 20px 8px;
+  }
+
+  .benefit strong {
+    font-size: 24px;
+  }
+
+  .benefit span {
+    font-size: 10px;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 38px;
+  }
+
+  .course-feature,
+  .course-feature.reverse {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 40px 0 70px;
+  }
+
+  .course-feature.reverse .course-visual {
+    order: 0;
+  }
+
+  .course-visual img {
+    height: 320px;
+  }
+
+  .course-list {
+    gap: 10px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-process {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    padding: 25px 20px;
+  }
+
+  .cta-section {
+    padding: 75px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="brand" href="../index.html">
+    <img src="../lovinity-logo.png" alt="Lovinity Academy ロゴ">
+    <span>Lovinity Academy</span>
+  </a>
+
+  <nav>
+    <a href="../index.html#about">ABOUT</a>
+    <a href="../index.html#courses">COURSES</a>
+    <a href="../index.html#why">WHY LOVINITY?</a>
+    <a href="../index.html#prices">PRICE</a>
+    <a href="../index.html#schedule">SCHEDULE</a>
+    <a href="../index.html#trial">TRIAL</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+
+    <div class="hero-copy">
+      <span class="eyebrow">LOVINITY ONLINE ENGLISH</span>
+
+      <h1>
+        英語が変わる。<br>
+        <em>未来が広がる。</em>
+      </h1>
+
+      <p class="description">
+        「英語が苦手」を「わかる！」に。<br>
+        「いつか話したい」を「話せる！」に。<br>
+        あなたのペースで、一歩ずつ。
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn" href="#trial">
+          無料体験レッスン
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <a class="btn btn-outline" href="#courses">
+          コースを見る
+        </a>
+      </div>
+
+      <div class="hero-tags">
+        <span>セミプライベート（講師1名・生徒2名）</span>
+        <span>1回30分</span>
+        <span>月8回</span>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <img
+        class="hero-photo"
+        src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+        alt="ノートを広げて学習するイメージ写真"
+        fetchpriority="high"
+        onerror="this.onerror=null;this.src='../course-english.jpg.PNG';">
+
+      <div class="hero-sticker">
+        <strong>30 min × 8</strong>
+        <span>学びを、毎日の習慣に。</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BENEFITS -->
+<div class="benefits">
+  <div class="container benefit-grid">
+
+    <div class="benefit">
+      <strong>30 min</strong>
+      <span>集中しやすい授業時間</span>
+    </div>
+
+    <div class="benefit">
+      <strong>8 lessons</strong>
+      <span>月8回・週2回目安</span>
+    </div>
+
+    <div class="benefit">
+      <strong>1 on 1</strong>
+      <span>自分のペースで学べる</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container intro">
+
+    <span class="eyebrow">OUR LEARNING STYLE</span>
+
+    <h2>
+      英語を学ぶことが、<br>
+      特別なことではなくなるように。
+    </h2>
+
+    <p>
+      Lovinity Academyのオンライン英語は、<br>
+      <strong>1回30分・月8回。</strong>
+    </p>
+
+    <p>
+      短い時間でも定期的に英語に触れ、<br>
+      週2回を目安に学習と復習を繰り返す。<br>
+      知識を少しずつ積み重ねながら、<br>
+      学ぶことを日常の習慣にしていきます。
+    </p>
+
+    <p>
+      一時的な成果だけでなく、<br>
+      <strong>学び続ける力を育てること。</strong><br>
+      それが私たちの大切にする学習スタイルです。
+    </p>
+
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section bg-cream" id="courses">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">FIND YOUR COURSE</span>
+      <h2>Junior English</h2>
+      <div class="gold-line"></div>
+      <p>高校入試に向けて基礎から学ぶジュニア英語。</p>
+    </div>
+
+    <!-- JUNIOR -->
+    <article class="course-feature" id="junior">
+
+      <div class="course-visual">
+        <img
+          src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+          alt="学習に取り組む生徒のイメージ写真"
+          loading="lazy"
+          onerror="this.onerror=null;this.src='../course-english.jpg.PNG';">
+
+        <span class="photo-label">JUNIOR ENGLISH</span>
+      </div>
+
+      <div class="course-copy">
+
+        <span class="number">01 / JUNIOR</span>
+
+        <h3>Junior English</h3>
+        <span class="course-subtitle">
+          ジュニア英語｜中学生・高校入試対策
+        </span>
+
+        <h4>
+          「英語が苦手」を、<br>
+          「わかる！」に変える。
+        </h4>
+
+        <p>
+          英語に苦手意識がある中学生を中心に、
+          高校入試に必要な基礎力を育てます。
+        </p>
+
+        <p>
+          学校の授業でつまずいた単元まで戻り、
+          一人ひとりの理解度に合わせて丁寧に指導。
+          わからないまま先へ進まず、
+          小さな「できた」を積み重ねます。
+        </p>
+
+        <ul class="course-list">
+          <li>中学英文法の基礎と復習</li>
+          <li>英単語・熟語</li>
+          <li>長文読解の基礎</li>
+          <li>英作文の練習</li>
+          <li>苦手単元の重点学習</li>
+          <li>学校の進度・目標に対応</li>
+        </ul>
+
+        <div class="price-panel">
+          <div>
+            <div class="price-label">
+              月額料金（税込）
+            </div>
+            <div class="small-note">
+              30分×月8回｜入会金無料
+            </div>
+          </div>
+
+          <div class="price-value">
+            ¥9,900<small> / 月</small>
+          </div>
+        </div>
+
+        <a class="btn" href="#trial">
+          ジュニア英語を無料体験
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+    </article>
+
+    
+
+    <p class="small-note" style="text-align:center">
+      ※掲載写真はレッスンのイメージです。
+    </p>
+
+  </div>
+</section>
+
+<!-- LEARNING STEPS -->
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">KEEP LEARNING</span>
+      <h2>Small Steps, Big Growth.</h2>
+      <div class="gold-line"></div>
+      <p>無理なく続けるための、3つの考え方。</p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>短い時間で集中</h3>
+        <p>
+          1回30分だから、
+          忙しい日常にも取り入れやすい。
+          一つひとつの学びを大切にします。
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>繰り返して定着</h3>
+        <p>
+          月8回、週2回を目安に英語に触れる。
+          学習と復習を重ねながら、
+          理解を深めていきます。
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>自信につなげる</h3>
+        <p>
+          自分のペースで質問し、
+          できることを増やしていく。
+          小さな成功体験を大切にします。
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- TEACHERS -->
+<section class="section bg-blue" id="teachers">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR TEACHERS</span>
+      <h2>Quality Matters.</h2>
+      <div class="gold-line"></div>
+      <p>英語力だけでなく、教える力も大切に。</p>
+    </div>
+
+    <div class="teacher-intro">
+      <p>
+        Lovinity Academyでは、
+        講師の国籍にかかわらず、
+        ネイティブレベルの英語力を採用基準としています。
+      </p>
+
+      <p>
+        英語を話せることと、教えられることは別。
+        語学力・発音・会話力に加え、
+        指導適性も確認する5段階の審査を設けています。
+      </p>
+    </div>
+
+    <div class="teacher-process">
+
+      <div class="teacher-step">
+        <span class="num">01</span>
+        <h3>語彙・文法</h3>
+        <p>
+          英語の知識と
+          正確性を確認
+        </p>
+      </div>
+
+      <div class="teacher-step">
+        <span class="num">02</span>
+        <h3>発音審査</h3>
+        <p>
+          録音によって
+          発音の明瞭さを確認
+        </p>
+      </div>
+
+      <div class="teacher-step">
+        <span class="num">03</span>
+        <h3>スピーキング</h3>
+        <p>
+          自然な説明力と
+          応答力を確認
+        </p>
+      </div>
+
+      <div class="teacher-step">
+        <span class="num">04</span>
+        <h3>模擬レッスン</h3>
+        <p>
+          実際の指導場面を
+          想定して評価
+        </p>
+      </div>
+
+      <div class="teacher-step">
+        <span class="num">05</span>
+        <h3>面接・指導適性</h3>
+        <p>
+          年齢や目的に応じた
+          指導力を確認
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INFORMATION -->
+<section class="section bg-cream" id="schedule">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">LESSON INFORMATION</span>
+      <h2>Lesson Guide</h2>
+      <div class="gold-line"></div>
+      <p>安心して始めるために。</p>
+    </div>
+
+    <div class="info-grid">
+
+      <div class="info-card">
+        <h3>レッスン概要</h3>
+
+        <div class="info-row">
+          <strong>対象</strong>
+          <span>ジュニア</span>
+        </div>
+
+        <div class="info-row">
+          <strong>授業形式</strong>
+          <span>オンライン・セミプライベート（講師1名・生徒2名）</span>
+        </div>
+
+        <div class="info-row">
+          <strong>授業時間</strong>
+          <span>1回30分</span>
+        </div>
+
+        <div class="info-row">
+          <strong>授業回数</strong>
+          <span>月8回</span>
+        </div>
+
+       
+<div class="info-row">
+  <strong>開講時間</strong>
+  <span>
+    月〜土曜日<br>
+    7:00〜22:00
+  </span>
+</div>
+
+
+        <div class="info-row">
+          <strong>受講日時</strong>
+          <span>
+            固定曜日・時間制。
+            講師と調整のうえ決定
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>お支払い</strong>
+          <span>
+            PayPay・前月末までの前払い
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>無料体験</strong>
+          <span>
+            各コース1回・30分
+            （スクール説明を含む）
+          </span>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>欠席・振替について</h3>
+
+        <div class="info-row">
+          <strong>欠席連絡</strong>
+          <span>
+            レッスン前日までにご連絡ください。
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>振替回数</strong>
+          <span>
+            期限内のご連絡で、
+            月2回（30分×2回）まで
+            ご相談いただけます。
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>振替期限</strong>
+          <span>
+            当月中を基本とし、
+            最長で翌月末まで。
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>講師都合</strong>
+          <span>
+            講師都合による休講は
+            振替で対応します。
+          </span>
+        </div>
+
+        <div class="info-row">
+          <strong>通信障害</strong>
+          <span>
+            原因や状況に応じて
+            個別に対応します。
+          </span>
+        </div>
+
+        <p class="small-note" style="margin-top:25px">
+          ご不明な点は、無料体験のお申し込み時に
+          お気軽にお問い合わせください。
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FREE TRIAL -->
+<section class="cta-section" id="trial">
+
+  <span class="eyebrow">YOUR FIRST STEP</span>
+
+  <h2>
+    その一歩が、<br>
+    未来を変えるかもしれない。
+  </h2>
+
+  <p>
+    英語を学び直したい方も、<br>
+    初めてチャレンジする方も。<br>
+    まずは30分、体験してみませんか？
+  </p>
+
+  <a
+    class="btn"
+    href="https://docs.google.com/forms/d/e/1FAIpQLSclvN1PK8gbPtt972mohpEUXd1xJemcz0GTDIUs7WPDaz1Qfg/viewform"
+    target="_blank"
+    rel="noopener noreferrer">
+    無料体験レッスンを申し込む
+    <span aria-hidden="true">→</span>
+  </a>
+
+  <p class="small-note">
+    無料体験は各コースお一人様1回まで。<br>
+    レッスンとスクール説明を30分以内に行います。<br>
+    フォーム送信後に日程を調整します。<br>
+    送信時点では予約確定となりません。
+  </p>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+  <span class="footer-brand">
+    Lovinity Academy
+  </span>
+
+  <p class="footer-tagline">
+    Dream, Create, Shine.
+  </p>
+
+  <div class="footer-links">
+    <a href="../index.html">HOME</a>
+    <a href="../index.html#courses">COURSES</a>
+    <a href="../terms.html">受講規約</a>
+    <a href="../privacy.html">プライバシーポリシー</a>
+<a href="../tokushoho.html">
+  特定商取引法に基づく表記
+</a>
+
+  </div>
+
+  <p>
+    <a href="mailto:lovinityacademy@gmail.com">
+      lovinityacademy@gmail.com
+    </a>
+  </p>
+
+  <small>
+    &copy; 2026 Lovinity Academy
+  </small>
+
+</footer>
+
+<!-- スマートフォン用・無料体験固定ボタン -->
+<div class="mobile-trial-bar">
+  <a
+    href="https://docs.google.com/forms/d/e/1FAIpQLSclvN1PK8gbPtt972mohpEUXd1xJemcz0GTDIUs7WPDaz1Qfg/viewform"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mobile-trial-button"
+  >
+    無料体験レッスンを申し込む
+    <span aria-hidden="true">→</span>
+  </a>
+  <p>各コースお一人様1回まで</p>
+</div>
+
+<style>
+.mobile-trial-bar {
+  display: none;
+}
+
+@media screen and (max-width: 767px) {
+  .mobile-trial-bar {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    padding: 11px 16px
+      calc(9px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97);
+    border-top: 1px solid #e7ddca;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.06);
+  }
+
+  .mobile-trial-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-height: 49px;
+    padding: 11px 15px;
+    background: #b9954b;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+  }
+
+  .mobile-trial-button:hover,
+  .mobile-trial-button:focus-visible {
+    background: #947439;
+  }
+
+  .mobile-trial-bar p {
+    margin: 5px 0 0;
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.4;
+    color: #777777;
+  }
+
+  body {
+    padding-bottom: calc(
+      100px + env(safe-area-inset-bottom)
+    );
+  }
+}
+</style>
+
+</body>
+</html>
+
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
