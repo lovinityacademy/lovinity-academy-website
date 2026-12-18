@@ -1,6 +1,1567 @@
 
 <!DOCTYPE html>
 <html lang="ja">
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lovinity Academy公式サイト。オンライン英語・韓国語・日本語、アート、演劇、芸能を通じて一人ひとりの可能性を育むスクール。">
+<title>Lovinity Academy | Dream, Create, Shine.</title>
+
+<link rel="icon" type="image/png" href="lovinity-logo.png">
+<link rel="apple-touch-icon" href="lovinity-logo.png">
+
+<style>
+:root {
+  --gold: #b9954b;
+  --dark: #202020;
+  --cream: #faf8f3;
+  --line: #e7ddca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", "Hiragino Kaku Gothic ProN", Arial, sans-serif;
+  color: var(--dark);
+  background: white;
+  line-height: 1.8;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  max-width: 38px;
+  max-height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+nav a {
+  color: var(--dark);
+  font-size: 11px;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 570px;
+  background: linear-gradient(145deg, #fff, #f7f2e7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 5vw, 50px);
+  font-weight: normal;
+  letter-spacing: 2px;
+  margin: 10px 0;
+}
+
+.tagline {
+  font-family: Georgia, serif;
+  letter-spacing: 4px;
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: 14px;
+  margin: 18px 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--gold);
+  color: white;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 13px;
+  margin-top: 14px;
+  text-align: center;
+}
+
+.button:hover {
+  background: #947439;
+}
+
+.button-outline {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid var(--gold);
+  color: #80642e;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.button-outline:hover {
+  background: var(--cream);
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 75px 20px;
+  scroll-margin-top: 100px;
+}
+
+.section-alt {
+  background: var(--cream);
+}
+
+h2 {
+  font-family: Georgia, serif;
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 27px;
+  font-weight: normal;
+  margin: 0 0 12px;
+}
+
+.gold-line {
+  height: 2px;
+  width: 55px;
+  background: var(--gold);
+  margin: 0 auto 28px;
+}
+
+.center {
+  text-align: center;
+}
+
+.muted {
+  color: #666;
+  font-size: 13px;
+}
+
+.lead {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 28px 24px;
+  border-radius: 5px;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: normal;
+  color: var(--gold);
+  margin: 0 0 8px;
+}
+
+.card .jp {
+  font-size: 14px;
+}
+
+.course-photo {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 18px;
+}
+
+.chip {
+  display: inline-block;
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  font-size: 11px;
+  margin: 5px 4px 8px 0;
+}
+
+.price {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+.course-catch {
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.6;
+  margin: 18px 0 12px;
+}
+
+.course-detail {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.course-point {
+  border-left: 3px solid var(--gold);
+  background: var(--cream);
+  padding: 12px 14px;
+  margin: 20px 0;
+  font-size: 12px;
+}
+
+.course-point strong {
+  display: block;
+  color: #80642e;
+  margin-bottom: 5px;
+}
+
+.course-point ul {
+  padding-left: 18px;
+  margin: 5px 0;
+}
+
+.course-point li {
+  margin: 3px 0;
+}
+
+.course-divider {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 24px 0;
+}
+
+.highlight-box {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 35px 30px;
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  text-align: center;
+}
+
+.highlight-box h3 {
+  color: #80642e;
+  font-size: 21px;
+  margin-top: 0;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.why-card {
+  padding: 30px 25px;
+  background: white;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.why-number {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.why-card h3 {
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+.why-card p {
+  font-size: 13px;
+  color: #555;
+}
+
+.teacher-note {
+  max-width: 850px;
+  margin: 35px auto 0;
+  padding: 25px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  font-size: 13px;
+}
+
+.teacher-note h3 {
+  color: #80642e;
+  margin: 0 0 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 15px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--cream);
+}
+
+td:last-child {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.notice {
+  border: 1px solid var(--line);
+  padding: 28px;
+  text-align: center;
+  background: white;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.schedule-grid .card h3 {
+  font-size: 19px;
+}
+
+.schedule-time {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+footer h2 {
+  color: var(--gold);
+  font-size: 23px;
+}
+
+footer small {
+  color: #bbb;
+}
+
+@media (max-width: 650px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 11px;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  section {
+    padding: 55px 18px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 11px 6px;
+  }
+
+  .course-photo {
+    height: 200px;
+  }
+
+  .card {
+    padding: 23px 19px;
+  }
+
+  .highlight-box {
+    padding: 25px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="brand" href="index.html">
+    <img src="lovinity-logo.png" alt="Lovinity Academy ロゴ">
+    <span>Lovinity Academy</span>
+  </a>
+
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#courses">COURSES</a>
+    <a href="#why">WHY LOVINITY?</a>
+    <a href="#prices">PRICE</a>
+    <a href="#schedule">SCHEDULE</a>
+    <a href="#trial">TRIAL</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Lovinity Academy</h1>
+  <p class="tagline">Dream, Create, Shine.</p>
+
+  <p class="hero-sub">
+    学ぶ。創る。輝く。<br>
+    一人ひとりの可能性を未来へ。
+  </p>
+
+  <a class="button" href="#courses">EXPLORE COURSES</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>ABOUT US</h2>
+  <div class="gold-line"></div>
+
+  <p class="center">
+    Lovinity Academyは、語学・アート・演劇・芸能を通して、<br>
+    一人ひとりの個性と可能性を育む学びの場です。
+  </p>
+
+  <p class="center muted">
+    子どもから大人まで。<br>
+    新しい世界に出会い、自分らしく輝く未来へ。
+  </p>
+</section>
+
+<!-- LEARNING STYLE -->
+<div class="section-alt">
+<section id="learning-style">
+  <h2>OUR LEARNING STYLE</h2>
+  <div class="gold-line"></div>
+
+  <p class="lead">
+    30分 × 月8回に込めた想い
+  </p>
+
+  <div class="highlight-box">
+    <h3>学ぶことを、日常の習慣に。</h3>
+
+    <p>
+      Lovinity Academyのオンライン語学レッスンは、<br>
+      <strong>1回30分・週2回・月8回</strong>を基本としています。
+    </p>
+
+    <p>
+      長時間の授業を一度に受けるよりも、<br>
+      短い時間でも定期的に学び、<br>
+      言葉に触れる習慣をつくることを大切にしています。
+    </p>
+
+    <p>
+      週2回を目安に学習し、<br>
+      復習と実践を繰り返しながら、<br>
+      少しずつ自信を積み重ねていく。
+    </p>
+
+    <p>
+      「勉強しなければ」から、<br>
+      <strong>「学ぶことが日常になる」へ。</strong>
+    </p>
+
+    <p>
+      一時的な成果だけでなく、<br>
+      学び続ける力を育てていきます。
+    </p>
+  </div>
+</section>
+</div>
+
+<!-- COURSES -->
+<section id="courses">
+  <h2>LANGUAGE DIVISION</h2>
+  <div class="gold-line"></div>
+  <p class="center">オンライン語学レッスン</p>
+
+  <div class="grid">
+
+    <!-- ENGLISH -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-english.jpg.PNG"
+           alt="オンライン英語レッスンのイメージ"
+           loading="lazy">
+
+      <h3>Online English</h3>
+      <p class="jp">オンライン英語</p>
+
+      <span class="chip">ジュニア</span>
+      
+      <span class="chip">セミプライベート（講師1名・生徒2名）</span>
+
+      <h4 class="course-catch">
+        「英語が苦手」を「わかる！」に変える。
+      </h4>
+
+      <p><strong>ジュニア｜高校入試対策・中学生中心</strong></p>
+
+      <p class="course-detail">
+        英語に苦手意識がある中学生を中心に、
+        高校入試に必要な英文法・語彙・長文読解・英作文を、
+        一人ひとりの理解度に合わせて指導します。
+        学校の授業でつまずいた単元まで戻り、
+        基礎から丁寧に学習。
+        わからないまま先へ進まず、
+        入試に向けた実力と自信を育てます。
+      </p>
+
+      <div class="course-point">
+        <strong>ジュニアコースの特徴</strong>
+        <ul>
+          <li>高校入試に向けた英語の基礎固め</li>
+          <li>苦手な文法・単元の復習</li>
+          <li>長文読解・英作文への対応</li>
+          <li>理解度に合わせたセミプライベート（講師1名・生徒2名）指導</li>
+        </ul>
+      </div>
+
+      <div class="price">¥9,900 / 月</div>
+
+      <p class="muted">30分 × 月8回（週2回）</p>
+<hr class="course-divider">
+
+      <p><strong>英語講師の採用基準</strong></p>
+
+      <p class="course-detail">
+        Lovinity Academyでは、
+        独自の英語力・発音審査を実施し、
+        当スクールの基準を満たした講師を採用。
+        語彙力や文法知識だけでなく、
+        明瞭で自然な発音、会話力、
+        指導適性も重視しています。
+      </p>
+
+      <a class="button-outline" href="courses/english.html">
+        オンライン英語の詳細を見る
+      </a>
+    </article>
+
+    <!-- KOREAN -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-korean.jpg.PNG"
+           alt="オンライン韓国語レッスンのイメージ"
+           loading="lazy">
+
+      <h3>Online Korean</h3>
+      <p class="jp">オンライン韓国語</p>
+
+      <span class="chip">全年齢対象</span>
+      <span class="chip">セミプライベート（講師1名・生徒2名）</span>
+
+      <h4 class="course-catch">
+        好きな韓国を、もっと身近に。
+      </h4>
+
+      <p class="course-detail">
+        韓国語を初めて学ぶ方から、
+        旅行や留学を目指す方まで。
+        韓国語の基礎を学びながら、
+        実際の会話で使える表現を身につけます。
+        韓国の文化や日常生活にも触れながら、
+        自分のペースで楽しく学べる
+        セミプライベート（講師1名・生徒2名）レッスンです。
+      </p>
+
+      <div class="course-point">
+        <strong>このコースの特徴</strong>
+        <ul>
+          <li>初心者から学べる少人数指導</li>
+          <li>韓国旅行・留学に役立つ表現</li>
+          <li>日常会話と文化への理解</li>
+          <li>学習目的に合わせたレッスン</li>
+        </ul>
+      </div>
+
+      <p class="muted">30分 × 月8回</p>
+      <div class="price">¥12,000 / 月</div>
+      <a class="button-outline" href="courses/korean.html">
+  オンライン韓国語の詳細を見る
+</a>
+    </article>
+
+    <!-- JAPANESE -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-japanese.jpg.PNG"
+           alt="オンライン日本語レッスンのイメージ"
+           loading="lazy">
+
+      <h3>Online Japanese</h3>
+      <p class="jp">オンライン日本語</p>
+
+      <span class="chip">キッズ</span>
+      
+
+      <h4 class="course-catch">
+        日本語を学ぶ。友達とつながる。
+      </h4>
+
+      <p><strong>キッズ｜3〜6名グループ</strong></p>
+
+      <p class="course-detail">
+        日本在住の外国人家庭のお子さまを中心に、
+        日本語を学ぶだけでなく、
+        友達と話し、考え、気持ちを伝える
+        楽しさを大切にした少人数レッスン。
+        日本での学校生活や日常生活につながる
+        日本語を育みます。
+      </p>
+
+      <div class="course-point">
+        <strong>キッズコースの特徴</strong>
+        <ul>
+          <li>3〜6名の少人数グループ</li>
+          <li>友達との会話を通じた学習</li>
+          <li>日本での学校生活に役立つ日本語</li>
+          <li>言葉とコミュニケーションを両立</li>
+        </ul>
+      </div>
+
+      <div class="price">¥7,700 / 月</div>
+
+      <p class="muted">30分 × 月8回（週2回）</p>
+<a class="button-outline" href="courses/japanese.html">
+  オンライン日本語の詳細を見る
+</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- IN PERSON -->
+<div class="section-alt">
+<section id="in-person">
+  <h2>IN-PERSON CLASSES</h2>
+  <div class="gold-line"></div>
+  <p class="center">対面レッスン</p>
+
+  <div class="grid">
+
+    <!-- ART -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-art.jpg.PNG"
+           alt="アートと英語のレッスンイメージ"
+           loading="lazy">
+
+      <h3>Art de English</h3>
+      <p>アート × 英語</p>
+
+      <h4 class="course-catch">
+        英語を勉強するのではなく、英語で創る。
+      </h4>
+
+      <p class="course-detail">
+        絵を描く、色を選ぶ、作品を作る。
+        子どもたちが夢中になれる
+        アート活動の中で、
+        英語に自然と触れていきます。
+        正解を探すだけでなく、
+        自分らしく表現することを大切に。
+        創造力と英語への親しみを同時に育てます。
+      </p>
+
+      <div class="course-point">
+        <strong>このコースの特徴</strong>
+        <ul>
+          <li>アートと英語を組み合わせた体験型学習</li>
+          <li>創造力と自己表現を重視</li>
+          <li>作品制作を通じた自然な英語体験</li>
+        </ul>
+      </div>
+
+      <p class="muted">50分 × 月4回</p>
+      <div class="price">¥9,900 / 月</div>
+      <a class="button-outline" href="courses/art.html">
+  Art de Englishの詳細を見る
+</a>
+    </article>
+
+    <!-- KIDS ACT -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-kids-act.jpg.PNG"
+           alt="演劇レッスンのイメージ"
+           loading="lazy">
+
+      <h3>Kids Performance</h3>
+      <p>演劇・パフォーマンス</p>
+
+      <h4 class="course-catch">
+        自分を表現する力は、一生の財産になる。
+      </h4>
+
+      <p class="course-detail">
+        演劇・パフォーマンスの分野で
+        専門性を持つ外部講師を迎え、
+        子どもたちの個性と表現力を育みます。
+        発声・身体表現・演技・
+        コミュニケーションを通して、
+        人前で自分を表現する自信や、
+        仲間と協力する力を養います。
+      </p>
+
+      <div class="course-point">
+        <strong>このコースの特徴</strong>
+        <ul>
+          <li>外部専門講師による指導</li>
+          <li>演技・発声・身体表現</li>
+          <li>自己表現力と協調性の育成</li>
+          <li>仲間と作品を創る経験</li>
+        </ul>
+      </div>
+
+      <p class="muted">50分 × 月4回</p>
+      <div class="price">¥16,500 / 月</div>
+      <a class="button-outline" href="courses/kids-act.html">
+  Kids Performanceの詳細を見る
+</a>
+    </article>
+
+    <!-- ENTERTAINMENT -->
+    <article class="card">
+      <img class="course-photo"
+           src="course-entertainment.jpg.PNG"
+           alt="芸能レッスンのイメージ"
+           loading="lazy">
+
+      <h3>Entertainment Course</h3>
+      <p>芸能コース（ボーカル・ダンス・演技・語学）</p>
+
+      <h4 class="course-catch">
+        才能を、一つのジャンルに閉じ込めない。
+      </h4>
+
+      <p class="course-detail">
+        ボーカル・ダンス・演技・語学を
+        組み合わせた総合エンターテインメントコース。
+        各分野の専門性を持つ外部講師による
+        指導を通して、
+        技術だけでなく、表現力・個性・
+        コミュニケーション力を総合的に磨きます。
+        一人ひとりの可能性を広げ、
+        自分らしく輝ける表現者を育てます。
+      </p>
+
+      <div class="course-point">
+        <strong>このコースの特徴</strong>
+        <ul>
+          <li>各分野の外部専門講師による指導</li>
+          <li>ボーカル・ダンス・演技・語学</li>
+          <li>ジャンルを横断する総合的な学び</li>
+          <li>個性と表現力を伸ばす指導</li>
+        </ul>
+      </div>
+
+      
+<p>平均週4日（月15日）</p>
+<p>19:00〜22:00</p>
+<p>※開講日は月ごとのスケジュールにより異なります。</p>
+      <a class="button-outline" href="courses/entertainment.html">
+  芸能コースの詳細を見る
+</a>
+    </article>
+
+  </div>
+
+<p class="center muted">
+  ※掲載写真はレッスンのイメージです。<br>
+  ※対面レッスンは原則として同じレンタルスタジオにて開催しております。<br>
+  ※会場の変更や通常とは異なる会場で実施する場合は、
+  事前にご案内いたします。
+</p>
+
+</section>
+</div>
+
+<!-- WHY LOVINITY -->
+<section id="why">
+  <h2>WHY LOVINITY?</h2>
+  <div class="gold-line"></div>
+
+  <p class="center">
+    Lovinity Academyが大切にしていること
+  </p>
+
+  <div class="why-grid">
+
+    <div class="why-card">
+      <div class="why-number">01</div>
+      <h3>独自の講師審査</h3>
+      <p>
+        英語講師は当スクールの規定審査を実施。
+        語彙・文法・発音・会話力・指導適性を重視し、
+        質の高い学びを目指します。
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-number">02</div>
+      <h3>一人ひとりに合う学び</h3>
+      <p>
+        セミプライベート（講師1名・生徒2名）指導や少人数レッスンを通して、
+        年齢・目的・理解度に合わせた
+        学習環境を大切にします。
+      </p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-number">03</div>
+      <h3>専門講師による指導</h3>
+      <p>
+        演劇・芸能分野では、
+        各分野に専門性を持つ外部講師と連携。
+        技術と表現力を育みます。
+      </p>
+    </div>
+
+  </div>
+
+  <div class="teacher-note">
+    <h3>講師の質へのこだわり</h3>
+
+    <p>
+      Lovinity Academyは、学ぶ内容だけでなく、
+      「誰から学ぶか」も大切にしています。
+      英語コースでは独自の採用審査を通して
+      語学力と発音、指導適性を確認。
+      演劇・芸能コースでは外部専門講師の
+      知識と経験を活かした指導を目指しています。
+    </p>
+  </div>
+</section>
+
+<!-- PRICES -->
+<div class="section-alt">
+<section id="prices">
+  <h2>LESSON FEES</h2>
+  <div class="gold-line"></div>
+
+  <p class="center">月額料金一覧</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>コース</th>
+        <th>月額料金（税込）</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>オンライン英語｜ジュニア</td>
+        <td>¥9,900</td>
+      </tr>
+      
+      <tr>
+        <td>オンライン韓国語｜全年齢</td>
+        <td>¥12,000</td>
+      </tr>
+      <tr>
+        <td>オンライン日本語｜キッズ</td>
+        <td>¥7,700</td>
+      </tr>
+      
+      <tr>
+        <td>Art de English</td>
+        <td>¥9,900</td>
+      </tr>
+      <tr>
+        <td>Kids Performance</td>
+        <td>¥16,500</td>
+      </tr>
+      <tr>
+        <td>芸能コース</td>
+        <td>¥33,000</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="muted">
+    ※表示価格は税込・月額です。<br>
+    ※オンライン語学コースの入会金は無料です。<br>
+    ※Art de Englishの入会金は10,000円です。<br>
+    ※Kids Performanceおよび芸能コースの入会金は20,000円です。<br>
+    ※教材費等が別途必要となる場合は、事前にご案内します。
+  </p>
+</section>
+</div>
+
+<!-- SCHEDULE -->
+<section id="schedule">
+  <h2>LESSON SCHEDULE</h2>
+  <div class="gold-line"></div>
+
+  <p class="center">レッスンスケジュール</p>
+
+  <div class="schedule-grid">
+
+    <article class="card">
+      <h3>オンラインレッスン</h3>
+      <p>英語・韓国語・日本語</p>
+      <p><strong>月曜日〜土曜日</strong></p>
+      <p class="schedule-time">7:00〜22:00</p>
+      <p>毎週固定の曜日・時間で受講できます。</p>
+
+      <p class="muted">
+        ※講師の空き状況などにより、
+        ご希望に添えない場合があります。
+        受講日時は調整のうえ確定します。
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Art de English</h3>
+      <p><strong>毎週土曜日</strong></p>
+      <p class="schedule-time">10:00〜11:00</p>
+      <p>アート × 英語の対面クラス</p>
+    </article>
+
+    <article class="card">
+      <h3>Kids Performance</h3>
+      <p><strong>毎週土曜日</strong></p>
+
+      <p class="schedule-time">
+        13:00〜14:00<br>
+        14:00〜15:00<br>
+        15:00〜16:00
+      </p>
+
+      <p>演劇・パフォーマンスの対面クラス</p>
+    </article>
+
+    <article class="card">
+      <h3>芸能コース</h3>
+<p>平均週4日（月15日）</p>
+<p>19:00〜22:00</p>
+<p>※開講日は月ごとのスケジュールにより異なります。</p>
+      <p>ボーカル・ダンス・演技・語学</p>
+    </article>
+
+  </div>
+
+  <p class="center muted">
+    ※開講日時は変更となる場合があります。<br>
+    ※体験レッスンの日程はお申し込み後にご案内します。
+  </p>
+</section>
+
+<!-- FREE TRIAL FLOW -->
+<section id="trial-flow" class="lovinity-flow">
+  <div class="lovinity-extra-heading">
+    <span>FIRST STEP</span>
+    <h2>無料体験までの流れ</h2>
+    <div class="gold-line"></div>
+    <p>
+      はじめての方も、安心してお申し込みいただけます。
+    </p>
+  </div>
+
+  <div class="lovinity-flow-grid">
+    <div class="lovinity-flow-card">
+      <span class="flow-number">01</span>
+      <div class="flow-icon">✉</div>
+      <h3>お申し込み</h3>
+      <p>
+        専用フォームから、<br>
+        ご希望のコースや日時を<br>
+        お知らせください。
+      </p>
+    </div>
+
+    <div class="lovinity-flow-card">
+      <span class="flow-number">02</span>
+      <div class="flow-icon">✓</div>
+      <h3>日程のご案内</h3>
+      <p>
+        担当者よりご連絡し、<br>
+        レッスン日時や受講方法を<br>
+        ご案内いたします。
+      </p>
+    </div>
+
+    <div class="lovinity-flow-card">
+      <span class="flow-number">03</span>
+      <div class="flow-icon">☆</div>
+      <h3>無料体験レッスン</h3>
+      <p>
+        実際のレッスンを体験。<br>
+        スクールの説明も行い、<br>
+        ご質問にお答えします。
+      </p>
+    </div>
+  </div>
+
+  <div class="lovinity-flow-action">
+    <p>
+      まずは、あなたに合った学びを見つけるところから。
+    </p>
+    <a class="button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSclvN1PK8gbPtt972mohpEUXd1xJemcz0GTDIUs7WPDaz1Qfg/viewform"
+       target="_blank"
+       rel="noopener noreferrer">
+      無料体験を申し込む
+    </a>
+    <p class="muted">
+      ※お申し込み後に日程を調整いたします。<br>
+      ※フォーム送信時点では予約は確定しません。
+    </p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<div class="section-alt">
+<section id="faq" class="lovinity-faq">
+  <div class="lovinity-extra-heading">
+    <span>FREQUENTLY ASKED QUESTIONS</span>
+    <h2>よくあるご質問</h2>
+    <div class="gold-line"></div>
+    <p>
+      ご入会前によくいただくご質問をまとめました。
+    </p>
+  </div>
+
+  <div class="lovinity-faq-list">
+
+    <details>
+      <summary>初心者でも受講できますか？</summary>
+      <div class="faq-answer">
+        はい。英語・韓国語・日本語は、
+        初めて学ぶ方にも対応しています。
+        学習経験や目的に合わせてレッスンを行います。
+      </div>
+    </details>
+
+    <details>
+      <summary>無料体験レッスンはありますか？</summary>
+      <div class="faq-answer">
+        はい。各コースお一人様1回、
+        無料体験レッスンをご利用いただけます。
+        体験時間にはスクールの説明も含まれます。
+      </div>
+    </details>
+
+    <details>
+      <summary>無料体験後、必ず入会する必要がありますか？</summary>
+      <div class="faq-answer">
+        いいえ。体験後にレッスン内容や
+        受講条件をご確認いただき、
+        ご入会をご検討いただけます。
+      </div>
+    </details>
+
+    <details>
+      <summary>オンラインレッスンの曜日や時間は選べますか？</summary>
+      <div class="faq-answer">
+        オンライン語学コースは、
+        月曜日〜土曜日の7:00〜22:00に開講しています。
+        講師の空き状況などを確認し、
+        毎週固定の曜日・時間を調整します。
+      </div>
+    </details>
+
+    <details>
+      <summary>レッスンを欠席する場合はどうすればよいですか？</summary>
+      <div class="faq-answer">
+        原則として前日までにご連絡ください。
+        振替の可否や条件は、
+        受講コースによって異なります。
+        詳細はお申し込み時にご案内します。
+      </div>
+    </details>
+
+    <details>
+      <summary>教材費は月謝に含まれていますか？</summary>
+      <div class="faq-answer">
+        教材費等が別途必要となる場合は、
+        事前にご案内します。
+        ご利用になる教材についても、
+        コースに応じてご説明いたします。
+      </div>
+    </details>
+   
+<details>
+  <summary>対面レッスンはどこで行いますか？</summary>
+  <div class="faq-answer">
+    対面レッスンは、原則として同じレンタルスタジオにて
+    開催しております。（埼玉県・東京都内）
+    会場の変更や通常とは異なる会場で
+    レッスンを実施する場合には、
+    事前にご案内いたしますので、
+    安心してご参加ください。
+  </div>
+</details>
+
+
+    <details>
+      <summary>申し込み後、いつ予約が確定しますか？</summary>
+      <div class="faq-answer">
+        フォーム送信後、担当者より日程調整の
+        ご連絡をいたします。
+        フォームを送信した時点では、
+        予約確定とはなりません。
+      </div>
+    </details>
+
+    <details>
+      <summary>その他の質問はどこに問い合わせればよいですか？</summary>
+      <div class="faq-answer">
+        メールにてお問い合わせください。<br>
+        <a href="mailto:lovinityacademy@gmail.com">
+          lovinityacademy@gmail.com
+        </a>
+      </div>
+    </details>
+
+  </div>
+</section>
+</div>
+
+<!-- ADDITIONAL STYLES -->
+<style>
+.lovinity-extra-heading {
+  text-align:center;
+  margin-bottom:42px;
+}
+
+.lovinity-extra-heading > span {
+  display:block;
+  color:#b9954b;
+  font-size:11px;
+  letter-spacing:3px;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+
+.lovinity-extra-heading p {
+  color:#666;
+  font-size:14px;
+}
+
+.lovinity-flow-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-top:40px;
+}
+
+.lovinity-flow-card {
+  position:relative;
+  padding:34px 24px;
+  text-align:center;
+  background:#faf8f3;
+  border:1px solid #e7ddca;
+  border-radius:7px;
+}
+
+.flow-number {
+  color:#b9954b;
+  font:normal 28px Georgia,serif;
+}
+
+.flow-icon {
+  width:62px;
+  height:62px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:17px auto;
+  border:1px solid #d7c39b;
+  border-radius:50%;
+  color:#987637;
+  font-size:28px;
+  background:white;
+}
+
+.lovinity-flow-card h3 {
+  font-size:18px;
+  margin:10px 0;
+}
+
+.lovinity-flow-card p {
+  font-size:13px;
+  color:#666;
+  line-height:2;
+}
+
+.lovinity-flow-action {
+  text-align:center;
+  margin-top:35px;
+}
+
+.lovinity-flow-action > p:first-child {
+  font-size:15px;
+}
+
+.lovinity-flow-action .muted {
+  margin-top:17px;
+}
+
+.lovinity-faq-list {
+  max-width:850px;
+  margin:0 auto;
+}
+
+.lovinity-faq-list details {
+  margin-bottom:12px;
+  background:#fff;
+  border:1px solid #e7ddca;
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.lovinity-faq-list summary {
+  position:relative;
+  padding:20px 48px 20px 22px;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:bold;
+  list-style:none;
+}
+
+.lovinity-faq-list summary::-webkit-details-marker {
+  display:none;
+}
+
+.lovinity-faq-list summary::before {
+  content:"Q.";
+  color:#b9954b;
+  margin-right:10px;
+}
+
+.lovinity-faq-list summary::after {
+  content:"+";
+  position:absolute;
+  right:22px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:23px;
+  font-weight:normal;
+  color:#b9954b;
+}
+
+.lovinity-faq-list details[open] summary::after {
+  content:"−";
+}
+
+.lovinity-faq-list details[open] summary {
+  border-bottom:1px solid #eee5d5;
+}
+
+.faq-answer {
+  padding:20px 24px;
+  font-size:13px;
+  line-height:2;
+  color:#555;
+}
+
+.faq-answer::before {
+  content:"A.";
+  color:#b9954b;
+  font-weight:bold;
+  margin-right:10px;
+}
+
+.faq-answer a {
+  color:#987637;
+}
+
+@media(max-width:700px) {
+  .lovinity-flow-grid {
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+
+  .lovinity-flow-card {
+    padding:26px 20px;
+  }
+
+  .lovinity-extra-heading {
+    margin-bottom:30px;
+  }
+
+  .lovinity-faq-list summary {
+    padding:18px 43px 18px 16px;
+    font-size:13px;
+  }
+
+  .faq-answer {
+    padding:17px 19px;
+  }
+}
+</style>
+
+<!-- TRIAL -->
+<div class="section-alt">
+<section id="trial">
+  <h2>TRIAL LESSON</h2>
+  <div class="gold-line"></div>
+
+  <div class="notice">
+    <h3>無料体験レッスン・お問い合わせ</h3>
+
+    <p>
+      あなたに合ったコースで、<br>
+      新しい学びを始めてみませんか？
+    </p>
+
+    <p>
+      各コースお一人様1回、
+      無料体験レッスンをご利用いただけます。
+    </p>
+
+    <p>
+      ご希望のコースと体験日時をお選びいただき、
+      お気軽にお申し込みください。
+    </p>
+
+    <a class="button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSclvN1PK8gbPtt972mohpEUXd1xJemcz0GTDIUs7WPDaz1Qfg/viewform"
+       target="_blank"
+       rel="noopener noreferrer">
+      体験レッスンを申し込む
+    </a>
+
+    <p class="muted">
+      ※無料体験は各コース1回までです。<br>
+      ※体験時間にはコース説明等を含みます。<br>
+      ※お申し込み後、担当者より日程調整のご連絡をいたします。<br>
+      ※フォーム送信時点では予約は確定しません。
+    </p>
+
+    <p>
+      お問い合わせ：
+      <a href="mailto:lovinityacademy@gmail.com">
+        lovinityacademy@gmail.com
+      </a>
+    </p>
+
+    <p>
+      Instagram：
+      <a href="https://www.instagram.com/lovinityacademy/"
+         target="_blank"
+         rel="noopener noreferrer">
+        @lovinityacademy
+      </a>
+    </p>
+  </div>
+</section>
+</div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+  <h2>Lovinity Academy</h2>
+  <p>Dream, Create, Shine.</p>
+
+  <!-- LEGAL LINKS -->
+  <nav class="footer-legal-links" aria-label="規約・運営情報">
+    <a href="terms.html">受講規約</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="tokushoho.html">特定商取引法に基づく表記</a>
+  </nav>
+
+  <small>&copy; 2026 Lovinity Academy</small>
+</footer>
+
+<style>
+/* FOOTER LEGAL LINKS */
+.footer-legal-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 24px auto 18px;
+  padding: 0 16px;
+}
+
+.footer-legal-links a {
+  color: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.8;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.footer-legal-links a:hover,
+.footer-legal-links a:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .footer-legal-links {
+    gap: 8px 18px;
+    margin: 20px auto 16px;
+  }
+
+  .footer-legal-links a {
+    font-size: 11px;
+  }
+}
+</style>
+
+
+<!-- MOBILE FIXED TRIAL BUTTON -->
+<div class="mobile-trial-bar">
+  <a
+    href="https://docs.google.com/forms/d/e/1FAIpQLSclvN1PK8gbPtt972mohpEUXd1xJemcz0GTDIUs7WPDaz1Qfg/viewform"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mobile-trial-button"
+    aria-label="無料体験レッスンを申し込む"
+  >
+    <span>無料体験レッスンを申し込む</span>
+    <span aria-hidden="true">→</span>
+  </a>
+  <p>各コースお一人様1回まで</p>
+</div>
+
+<style>
+/* PCでは非表示 */
+.mobile-trial-bar {
+  display: none;
+}
+
+/* スマートフォンのみ表示 */
+@media screen and (max-width: 767px) {
+
+  .mobile-trial-bar {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    padding: 11px 16px
+             calc(9px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,0.97);
+    border-top: 1px solid #e7ddca;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.06);
+  }
+
+  .mobile-trial-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 49px;
+    padding: 11px 15px;
+    background: #b9954b;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 5px;
+  }
+
+  .mobile-trial-button:hover,
+  .mobile-trial-button:focus-visible {
+    background: #947439;
+  }
+
+  .mobile-trial-bar p {
+    margin: 5px 0 0;
+    text-align: center;
+    color: #777777;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  /* 固定ボタンでページ下部が隠れないようにする */
+  body {
+    padding-bottom: calc(
+      100px + env(safe-area-inset-bottom)
+    );
+  }
+}
+</style>
+
+</body>
+</html>
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
